@@ -1,3 +1,9 @@
 <resources>
-    <string name="app_name">App-Industrial</string>
+    <string name="app_name">Controle Industrial</string>
+    <array name="turnos">
+        <item>Selecione o Turno</item>
+        <item>1º Turno (06h–14h)</item>
+        <item>2º Turno (14h–22h)</item>
+        <item>3º Turno (22h–06h)</item>
+    </array>
 </resources>
